@@ -79,6 +79,7 @@ export default function HeroSection() {
                   src="/compressed-altar-brujo.webp"
                   alt="Maestro realizando ritual de amor con altar rojo"
                   className="w-full h-64 object-cover rounded-lg"
+                  fetchPriority="high"
                 />
               </video>
             </div>
