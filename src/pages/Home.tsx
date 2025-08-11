@@ -66,7 +66,6 @@ export default function Home() {
       "name": "Maestro Alejandro Vega - Amarres de Amor",
       "description": "Curandero especialista en amarres de amor efectivos con más de 15 años de experiencia",
       "url": window.location.origin,
-      "telephone": "+52-55-1234-5678",
       "address": {
         "@type": "PostalAddress",
         "addressLocality": "Veracruz",

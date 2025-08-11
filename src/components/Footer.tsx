@@ -1,6 +1,4 @@
 import { 
-  Phone, 
-  Mail, 
   MapPin, 
   Clock, 
   Shield, 
@@ -21,18 +19,6 @@ export default function Footer() {
   };
 
   const contactInfo = [
-    {
-      icono: Phone,
-      titulo: "WhatsApp 24/7",
-      valor: "+52 55 1234 5678",
-      enlace: "https://wa.me/5255123456789?text=Hola,%20me%20interesa%20una%20consulta%20gratuita"
-    },
-    {
-      icono: Mail,
-      titulo: "Email",
-      valor: "maestro@alejandrovega.com",
-      enlace: "mailto:maestro@alejandrovega.com"
-    },
     {
       icono: MapPin,
       titulo: "Ubicación",
