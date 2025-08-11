@@ -264,3 +264,8 @@ body {
   -webkit-font-smoothing: antialased;
   -moz-osx-font-smoothing: grayscale;
 }
+
+/* Ocultar badge de Trae */
+div#trae-badge-plugin {
+  display: none;
+}
