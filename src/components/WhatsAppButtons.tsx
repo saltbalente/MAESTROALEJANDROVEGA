@@ -2,7 +2,7 @@ import { MessageCircle } from 'lucide-react';
 
 const WhatsAppButtons = () => {
   const handleChat = () => {
-    window.open('https://api.whatsapp.com/send?phone=19142090428&text=Necesito%20ayuda%20con%20el%20maestro/a', '_blank');
+    window.open('https://api.whatsapp.com/send?phone=19015636659&text=Necesito%20ayuda%20con%20el%20maestro/a', '_blank');
   };
 
   return (

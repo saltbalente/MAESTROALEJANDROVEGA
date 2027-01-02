@@ -174,7 +174,7 @@ export const testimoniosDestacados: Testimonio[] = [
 export const whatsappConfig: WhatsAppConfig = {
   phoneNumberId: import.meta.env.VITE_WHATSAPP_PHONE_NUMBER_ID || '',
   accessToken: import.meta.env.VITE_WHATSAPP_ACCESS_TOKEN || '',
-  businessPhoneNumber: import.meta.env.VITE_WHATSAPP_BUSINESS_NUMBER || '+19142090428',
+  businessPhoneNumber: import.meta.env.VITE_WHATSAPP_BUSINESS_NUMBER || '+19015636659',
   templateName: 'nuevo_lead_esoterico'
 };
 
